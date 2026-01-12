@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* SimuCore Custom Components */
+@layer components {
+  .metric-card {
+    @apply p-4 rounded-lg border-2 shadow-sm transition-all hover:shadow-md;
+  }
+  
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-500 hover:bg-gray-600 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+}
+
+@layer utilities {
+  .text-balance { 
+    text-wrap: balance; 
+  }
+}
